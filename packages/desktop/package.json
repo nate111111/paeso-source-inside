@@ -41,7 +41,7 @@
   "devDependencies": {
     "@electron/asar": "3.4.1",
     "@modelcontextprotocol/sdk": "1.32.2",
-    "@types/node": "24.6.0",
+    "@types/node": "26.6.12",
     "@types/ws": "8.18.1",
     "electron": "44.12.2",
     "typescript": "5.9.3",
